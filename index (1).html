@@ -1,0 +1,1248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>The Therapy Park - Where Healing Begins With the Healer</title>
+    <meta
+      name="description"
+      content="The Therapy Park offers counseling and mental health services built for real life. Book a session today."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              dark: "#1A1B27",
+              cream: "#F9F9F0",
+              gold: "#E4C76C",
+              lavender: "#C3B1E1",
+              sage: "#D0F0C0",
+              teal: "#A0D2D1",
+            },
+            fontFamily: {
+              serif: ["Playfair Display", "serif"],
+              sans: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <header
+      id="hdr"
+      class="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 grid grid-cols-2 md:grid-cols-3 items-center"
+      >
+        <nav
+          class="hidden md:flex items-center gap-6 text-sm font-medium text-white font-serif"
+        >
+          <a href="#hero" class="hover:text-gold transition-colors relative">
+            Home
+            <svg
+              class="absolute -bottom-2 left-0 w-full"
+              viewBox="0 0 40 10"
+              fill="none"
+              preserveAspectRatio="none"
+            >
+              <path
+                d="M0 5 Q 10 0 20 5 T 40 5"
+                stroke="#E4C76C"
+                stroke-width="1.5"
+                fill="none"
+              />
+            </svg>
+          </a>
+          <a href="#commitment" class="hover:text-gold transition-colors"
+            >About Us</a
+          >
+          <a href="#services" class="hover:text-gold transition-colors"
+            >Services</a
+          >
+          <a href="#blog" class="hover:text-gold transition-colors">Blogs</a>
+        </nav>
+        <a href="#" class="flex justify-start md:justify-center items-center">
+          <img
+            src="./assets/images/logo.png"
+            alt="The Therapy Park"
+            class="h-8 md:h-12"
+            onerror="
+              this.style.display = 'none';
+              this.nextElementSibling.style.display = 'inline';
+            "
+          />
+          <span class="text-white hidden font-serif font-bold text-xl"
+            >The Therapy Park</span
+          >
+        </a>
+        <div class="hidden md:flex items-center justify-end gap-4">
+          <button
+            class="bg-[#EAE49E] text-dark font-semibold px-6 py-2 rounded-md border border-white/50 shadow-[2px_2px_0px_white] hover:translate-y-px hover:shadow-[1px_1px_0px_white] transition-all text-sm font-serif"
+          >
+            Book a Session
+          </button>
+          <button
+            class="bg-[#D3C4E3] text-dark font-semibold px-6 py-2 rounded-md border border-white/50 shadow-[2px_2px_0px_white] hover:translate-y-px hover:shadow-[1px_1px_0px_white] transition-all text-sm font-serif"
+          >
+            Contact us
+          </button>
+        </div>
+        <button
+          id="mb"
+          class="md:hidden justify-self-end text-white"
+          aria-label="menu"
+        >
+          <svg
+            class="w-7 h-7"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </div>
+      <div id="mmenu" class="hidden bg-dark/95 px-6 py-4 space-y-3 md:hidden">
+        <a href="#hero" class="block text-white/80 hover:text-gold font-serif"
+          >Home</a
+        >
+        <a
+          href="#commitment"
+          class="block text-white/80 hover:text-gold font-serif"
+          >About Us</a
+        >
+        <a
+          href="#services"
+          class="block text-white/80 hover:text-gold font-serif"
+          >Services</a
+        >
+        <a href="#blog" class="block text-white/80 hover:text-gold font-serif"
+          >Blogs</a
+        >
+        <div class="flex flex-col gap-2 pt-2">
+          <button
+            class="bg-[#EAE49E] text-dark font-semibold px-6 py-2 rounded-md border border-white/50 shadow-[2px_2px_0px_white] text-sm font-serif text-center w-full"
+          >
+            Book a Session
+          </button>
+          <button
+            class="bg-[#D3C4E3] text-dark font-semibold px-6 py-2 rounded-md border border-white/50 shadow-[2px_2px_0px_white] text-sm font-serif text-center w-full"
+          >
+            Contact us
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section
+      id="hero"
+      class="relative min-h-screen bg-dark flex items-center overflow-hidden pt-28 pb-16"
+    >
+      <div
+        class="absolute inset-0 pointer-events-none flex justify-center items-end"
+      >
+        <img
+          src="./assets/images/Frame 8.png"
+          class="w-full max-w-6xl opacity-40 mb-10"
+          alt=""
+          onerror="this.style.display = 'none'"
+        />
+      </div>
+      <div
+        class="max-w-7xl mx-auto px-6 relative z-10 text-center w-full mt-12"
+      >
+        <div class="max-w-4xl mx-auto flex flex-col items-center">
+          <h1
+            class="font-serif font-medium text-5xl md:text-6xl leading-tight text-white mb-6"
+          >
+            Therapy and Counseling That<br />
+            <span
+              class="inline-block bg-[#EAE49E] text-dark px-4 py-1 mt-3 font-semibold"
+              >Holds You Through the Hard Parts</span
+            >
+          </h1>
+          <p
+            class="text-white/80 text-sm md:text-base max-w-2xl mb-12 leading-relaxed font-serif"
+          >
+            Over 1 in 8 people globally live with a mental health condition, yet
+            fewer than 1% seek timely support.<br class="hidden md:block" />
+            Our therapy and counseling and mental health services are here to
+            change that, one safe, judgment-free<br class="hidden md:block" />
+            session at a time.
+          </p>
+          <div class="flex flex-wrap gap-6 justify-center">
+            <button
+              class="bg-[#EAE49E] text-dark font-semibold px-8 py-3 rounded-md border border-white/50 shadow-[3px_3px_0px_white] hover:translate-y-[2px] hover:shadow-[1px_1px_0px_white] transition-all text-sm font-serif"
+            >
+              Book a Session
+            </button>
+            <button
+              class="bg-[#D3C4E3] text-dark font-semibold px-8 py-3 rounded-md border border-white/50 shadow-[3px_3px_0px_white] hover:translate-y-[2px] hover:shadow-[1px_1px_0px_white] transition-all text-sm font-serif"
+            >
+              Contact us
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WAVE -->
+    <div class="wave" style="background: #1a1b27">
+      <svg
+        viewBox="0 0 1280 72"
+        xmlns="http://www.w3.org/2000/svg"
+        preserveAspectRatio="none"
+        style="width: 100%; height: 72px; display: block"
+      >
+        <path
+          d="M0,36 C213,72 427,0 640,36 C853,72 1067,0 1280,36 L1280,72 L0,72Z"
+          fill="#F9F9F0"
+        />
+      </svg>
+    </div>
+
+    <!-- OUR COMMITMENT -->
+    <section id="commitment" class="bg-cream py-16 pb-24">
+      <div class="max-w-7xl mx-auto px-6 relative">
+        <div class="text-center mb-8 relative z-10">
+          <div class="inline-block relative">
+            <span
+              class="absolute top-1/2 left-[-60px] w-12 border-t border-dark/30"
+            ></span>
+            <h2
+              class="text-dark font-bold text-xl uppercase tracking-widest font-serif mx-4"
+            >
+              Our Commitment
+            </h2>
+            <span
+              class="absolute top-1/2 right-[-60px] w-12 border-t border-dark/30"
+            ></span>
+          </div>
+        </div>
+
+        <!-- Curved Line Background (Simulated) -->
+        <div
+          class="hidden md:block absolute top-1/2 left-0 right-0 h-32 border-b border-dark/10 rounded-[50%] -translate-y-4"
+        ></div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 relative z-10 mt-16">
+          <div class="text-center px-4">
+            <div
+              class="w-16 h-16 mx-auto mb-4 bg-white shadow-sm border border-dark/5 rounded-full flex items-center justify-center"
+            >
+              <span class="text-2xl text-dark">⌛</span>
+            </div>
+            <h3 class="text-dark font-bold text-sm uppercase tracking-wide">
+              Hourly Rate Guarantee
+            </h3>
+          </div>
+          <div class="text-center px-4 md:mt-12">
+            <div
+              class="w-16 h-16 mx-auto mb-4 bg-white shadow-sm border border-dark/5 rounded-full flex items-center justify-center"
+            >
+              <span class="text-2xl text-dark">📚</span>
+            </div>
+            <h3 class="text-dark font-bold text-sm uppercase tracking-wide">
+              CPD Training
+            </h3>
+          </div>
+          <div class="text-center px-4 md:mt-12">
+            <div
+              class="w-16 h-16 mx-auto mb-4 bg-white shadow-sm border border-dark/5 rounded-full flex items-center justify-center"
+            >
+              <span class="text-2xl text-dark">🤝</span>
+            </div>
+            <h3 class="text-dark font-bold text-sm uppercase tracking-wide">
+              Peer Network
+            </h3>
+          </div>
+          <div class="text-center px-4">
+            <div
+              class="w-16 h-16 mx-auto mb-4 bg-white shadow-sm border border-dark/5 rounded-full flex items-center justify-center"
+            >
+              <span class="text-2xl text-dark">👥</span>
+            </div>
+            <h3 class="text-dark font-bold text-sm uppercase tracking-wide">
+              Free Referral Client Base
+            </h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="bg-dark py-24">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-14">
+          <h2 class="h2 serif font-black text-4xl md:text-5xl text-white">
+            Counseling and Mental Health<br />Services Built for Real Life
+          </h2>
+          <p class="text-white/60 mt-4 max-w-xl mx-auto text-sm font-medium">
+            Most counseling and mental health services treat symptoms.<br />We
+            work on the person carrying them.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div
+            class="scard bg-[#647458]/40 rounded-xl p-8 h-64 flex flex-col justify-between relative overflow-hidden group"
+          >
+            <h3 class="text-white font-bold text-2xl z-10 w-2/3">
+              Individual<br />Therapy
+            </h3>
+            <div
+              class="absolute right-0 bottom-0 opacity-50 group-hover:opacity-70 transition-opacity w-32 h-32 flex items-end justify-end"
+            >
+              <span class="text-7xl">🧍</span>
+            </div>
+          </div>
+          <div
+            class="scard bg-[#6B5A63]/40 rounded-xl p-8 h-64 flex flex-col justify-between relative overflow-hidden group"
+          >
+            <h3 class="text-white font-bold text-2xl z-10 w-2/3">
+              Group<br />Therapy
+            </h3>
+            <div
+              class="absolute right-0 bottom-0 opacity-50 group-hover:opacity-70 transition-opacity w-32 h-32 flex items-end justify-end"
+            >
+              <span class="text-7xl">👥</span>
+            </div>
+          </div>
+          <div
+            class="scard bg-[#4A6B6A]/40 rounded-xl p-8 h-64 flex flex-col justify-between relative overflow-hidden group"
+          >
+            <h3 class="text-white font-bold text-2xl z-10 w-2/3">
+              Couples<br />Therapy
+            </h3>
+            <div
+              class="absolute right-0 bottom-0 opacity-50 group-hover:opacity-70 transition-opacity w-32 h-32 flex items-end justify-end"
+            >
+              <span class="text-7xl">💑</span>
+            </div>
+          </div>
+          <div
+            class="scard bg-[#5A634E]/40 rounded-xl p-8 h-64 flex flex-col justify-between relative overflow-hidden group"
+          >
+            <h3 class="text-white font-bold text-2xl z-10 w-2/3">
+              Specialised<br />Areas
+            </h3>
+            <div
+              class="absolute right-0 bottom-0 opacity-50 group-hover:opacity-70 transition-opacity w-32 h-32 flex items-end justify-end"
+            >
+              <span class="text-7xl">🎯</span>
+            </div>
+          </div>
+          <div
+            class="scard bg-[#827D95]/40 rounded-xl p-8 h-64 flex flex-col justify-between relative overflow-hidden group"
+          >
+            <h3 class="text-white font-bold text-2xl z-10 w-2/3">
+              Therapy for<br />Parents
+            </h3>
+            <div
+              class="absolute right-0 bottom-0 opacity-50 group-hover:opacity-70 transition-opacity w-32 h-32 flex items-end justify-end"
+            >
+              <span class="text-7xl">👨‍👩‍👧</span>
+            </div>
+          </div>
+          <div
+            class="scard bg-[#4A6B6A]/40 rounded-xl p-8 h-64 flex flex-col justify-between relative overflow-hidden group"
+          >
+            <h3 class="text-white font-bold text-2xl z-10 w-2/3">Workshops</h3>
+            <div
+              class="absolute right-0 bottom-0 opacity-50 group-hover:opacity-70 transition-opacity w-32 h-32 flex items-end justify-end"
+            >
+              <span class="text-7xl">🎓</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HEALER SECTION -->
+    <section class="bg-cream py-24">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <h2 class="h2 serif font-black text-4xl md:text-5xl text-dark mb-4">
+          Where Therapy and Counseling<br />Begins With the Healer
+        </h2>
+        <p
+          class="text-dark/70 max-w-2xl mx-auto mb-16 leading-relaxed font-medium"
+        >
+          We believe in taking care of our therapists as much as our clients.<br />Here's
+          how we support the healers.
+        </p>
+        <div class="flex flex-wrap justify-center gap-12 md:gap-20">
+          <div class="flex flex-col items-center">
+            <div class="w-20 h-20 mb-4 flex items-center justify-center">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                <path
+                  d="M30 0L38.8 21.2L60 30L38.8 38.8L30 60L21.2 38.8L0 30L21.2 21.2L30 0Z"
+                  fill="#E4C76C"
+                  opacity="0.8"
+                />
+                <circle cx="15" cy="15" r="5" fill="#C3B1E1" />
+              </svg>
+            </div>
+            <p class="text-dark font-bold text-sm tracking-wide uppercase">
+              Mentorship
+            </p>
+          </div>
+          <div class="flex flex-col items-center">
+            <div class="w-20 h-20 mb-4 flex items-center justify-center">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                <rect
+                  x="15"
+                  y="0"
+                  width="30"
+                  height="15"
+                  rx="4"
+                  fill="#C3B1E1"
+                  opacity="0.8"
+                />
+                <rect
+                  x="15"
+                  y="45"
+                  width="30"
+                  height="15"
+                  rx="4"
+                  fill="#C3B1E1"
+                  opacity="0.8"
+                />
+                <path d="M25 15L35 45" stroke="#1A1B27" stroke-width="4" />
+                <path d="M35 15L25 45" stroke="#1A1B27" stroke-width="4" />
+              </svg>
+            </div>
+            <p class="text-dark font-bold text-sm tracking-wide uppercase">
+              Trainings
+            </p>
+          </div>
+          <div class="flex flex-col items-center">
+            <div class="w-20 h-20 mb-4 flex items-center justify-center">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                <polygon
+                  points="30,0 60,52 0,52"
+                  fill="#E4C76C"
+                  opacity="0.6"
+                />
+                <polygon points="30,20 45,45 15,45" fill="#A0D2D1" />
+              </svg>
+            </div>
+            <p class="text-dark font-bold text-sm tracking-wide uppercase">
+              Workshops
+            </p>
+          </div>
+          <div class="flex flex-col items-center">
+            <div class="w-20 h-20 mb-4 flex items-center justify-center">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                <path
+                  d="M30 60C46.5685 60 60 46.5685 60 30C60 13.4315 46.5685 0 30 0C43 10 43 50 30 60Z"
+                  fill="#C3B1E1"
+                  opacity="0.8"
+                />
+              </svg>
+            </div>
+            <p class="text-dark font-bold text-sm tracking-wide uppercase">
+              Therapy
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFITS (SVG CAROUSEL) -->
+    <section class="bg-dark py-24 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-12">
+          <h2 class="h2 serif font-black text-4xl md:text-5xl text-white">
+            The Real Benefits of Therapy and<br />Counseling With Us
+          </h2>
+        </div>
+
+        <div class="relative max-w-5xl mx-auto">
+          <div class="overflow-hidden rounded-2xl">
+            <div class="ctrack" id="benefit-track">
+              <div class="cslide w-full">
+                <img
+                  src="./design-references/Benefits-Section01.svg"
+                  alt="Benefit 1"
+                  class="w-full h-auto"
+                  onerror="this.style.display = 'none'"
+                />
+              </div>
+              <div class="cslide w-full">
+                <img
+                  src="./design-references/Benefits-Section02.svg"
+                  alt="Benefit 2"
+                  class="w-full h-auto"
+                  onerror="this.style.display = 'none'"
+                />
+              </div>
+              <div class="cslide w-full">
+                <img
+                  src="./design-references/Benefits-Section03.svg"
+                  alt="Benefit 3"
+                  class="w-full h-auto"
+                  onerror="this.style.display = 'none'"
+                />
+              </div>
+              <div class="cslide w-full">
+                <img
+                  src="./design-references/Benefits-Section04.svg"
+                  alt="Benefit 4"
+                  class="w-full h-auto"
+                  onerror="this.style.display = 'none'"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="flex justify-center gap-3 mt-8" id="benefit-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="bg-cream py-24">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-14 relative inline-block w-full">
+          <h2
+            class="h2 serif font-black text-4xl md:text-5xl text-dark relative z-10"
+          >
+            Real People, Real Shifts in Therapy<br />and Counseling
+          </h2>
+          <div
+            class="absolute left-1/2 top-4 w-16 h-16 bg-gold/30 rounded-full -translate-x-[200px] -translate-y-6 z-0 mix-blend-multiply"
+          ></div>
+        </div>
+        <div class="relative max-w-6xl mx-auto">
+          <button
+            id="tp"
+            class="absolute left-[-20px] top-1/2 -translate-y-1/2 z-10 w-12 h-12 bg-white border border-dark/10 shadow-md text-dark rounded-md flex items-center justify-center hover:bg-cream"
+          >
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M15 19l-7-7 7-7"
+              />
+            </svg>
+          </button>
+          <button
+            id="tn"
+            class="absolute right-[-20px] top-1/2 -translate-y-1/2 z-10 w-12 h-12 bg-cream border border-dark/10 shadow-[2px_2px_0px_#1A1B27] text-dark rounded-md flex items-center justify-center hover:bg-white"
+          >
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              />
+            </svg>
+          </button>
+          <div class="overflow-hidden mx-10 py-6">
+            <div class="ctrack items-center" id="tt">
+              <div class="cslide w-full md:w-1/3 px-4">
+                <div
+                  class="bg-white border-2 border-dark rounded-lg p-8 shadow-[4px_4px_0px_#1A1B27] min-h-[300px] flex flex-col relative z-0"
+                >
+                  <p
+                    class="text-dark/80 text-sm leading-relaxed flex-1 font-medium"
+                  >
+                    "The Therapy Park changed how I understand myself. After
+                    three months of sessions, I finally have tools to manage my
+                    anxiety and actually live my life."
+                  </p>
+                  <div class="mt-6 pt-6 border-t border-dark/10">
+                    <p class="text-dark font-bold text-sm">- Anonymus</p>
+                  </div>
+                </div>
+              </div>
+              <div class="cslide w-full md:w-1/3 px-4">
+                <div
+                  class="bg-lavender/60 border-2 border-dark rounded-lg p-8 shadow-[4px_4px_0px_#1A1B27] min-h-[340px] flex flex-col relative z-10 transform scale-105"
+                >
+                  <p
+                    class="text-dark/90 text-sm leading-relaxed flex-1 font-medium"
+                  >
+                    "My couples therapist created a space where both of us felt
+                    heard. We came in barely speaking and left with a real plan.
+                    Truly transformative."
+                  </p>
+                  <div class="mt-6 pt-6 border-t border-dark/20">
+                    <p class="text-dark font-bold text-sm">- Anonymus</p>
+                  </div>
+                </div>
+              </div>
+              <div class="cslide w-full md:w-1/3 px-4">
+                <div
+                  class="bg-white border-2 border-dark rounded-lg p-8 shadow-[4px_4px_0px_#1A1B27] min-h-[300px] flex flex-col relative z-0"
+                >
+                  <p
+                    class="text-dark/80 text-sm leading-relaxed flex-1 font-medium"
+                  >
+                    "Unlike other places I tried, The Therapy Park matched me
+                    with exactly the right person. I feel genuinely seen. My
+                    healing has finally begun."
+                  </p>
+                  <div class="mt-6 pt-6 border-t border-dark/10">
+                    <p class="text-dark font-bold text-sm">- Anonymus</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEET THE TEAM (THERAPISTS) -->
+    <section class="bg-dark py-24">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2 class="h2 serif font-black text-4xl md:text-5xl text-white">
+            Meet The Team
+          </h2>
+        </div>
+        <div class="relative max-w-6xl mx-auto">
+          <button
+            id="mp"
+            class="absolute left-[-20px] top-1/2 -translate-y-1/2 z-10 w-12 h-12 bg-white/10 text-white border border-white/20 rounded-md flex items-center justify-center hover:bg-white/20"
+          >
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M15 19l-7-7 7-7"
+              />
+            </svg>
+          </button>
+          <button
+            id="mn"
+            class="absolute right-[-20px] top-1/2 -translate-y-1/2 z-10 w-12 h-12 bg-gold text-dark border border-gold rounded-md flex items-center justify-center hover:opacity-90"
+          >
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              />
+            </svg>
+          </button>
+          <div class="overflow-hidden mx-10">
+            <div class="ctrack" id="met">
+              <div class="cslide w-full md:w-1/3 px-4">
+                <div
+                  class="bg-white border border-white/10 rounded-xl overflow-hidden shadow-lg h-full flex flex-col"
+                >
+                  <img
+                    src="./assets/images/member.png"
+                    alt="Komal Sharma"
+                    class="w-full h-56 object-cover object-top"
+                    onerror="this.style.display = 'none'"
+                  />
+                  <div
+                    class="p-6 bg-white flex-1 flex flex-col justify-between"
+                  >
+                    <div>
+                      <h3 class="text-dark font-bold text-xl mb-1">
+                        Komal Sharma
+                      </h3>
+                      <div class="flex items-center gap-2 mb-4">
+                        <span
+                          class="text-dark font-medium text-xs bg-gold/40 px-3 py-1 border border-dark rounded-full"
+                          >Counseling Psychologist</span
+                        >
+                      </div>
+                      <p class="text-dark/60 text-sm font-medium mb-6">
+                        1-On-1: ₹800
+                      </p>
+                    </div>
+                    <button
+                      class="btn-g w-full text-sm py-3 flex items-center justify-between px-6 border border-dark shadow-[2px_2px_0px_#1A1B27]"
+                    >
+                      BOOK A SESSION <span class="text-xl">↗</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="cslide w-full md:w-1/3 px-4">
+                <div
+                  class="bg-white border border-white/10 rounded-xl overflow-hidden shadow-lg h-full flex flex-col"
+                >
+                  <img
+                    src="./assets/images/member-1.png"
+                    alt="Divya Srivastava"
+                    class="w-full h-56 object-cover object-top"
+                    onerror="this.style.display = 'none'"
+                  />
+                  <div
+                    class="p-6 bg-white flex-1 flex flex-col justify-between"
+                  >
+                    <div>
+                      <h3 class="text-dark font-bold text-xl mb-1">
+                        Divya Srivastava
+                      </h3>
+                      <div class="flex items-center gap-2 mb-4">
+                        <span
+                          class="text-dark font-medium text-xs bg-gold/40 px-3 py-1 border border-dark rounded-full"
+                          >Clinical Psychologist</span
+                        >
+                      </div>
+                      <p class="text-dark/60 text-sm font-medium mb-6">
+                        1-On-1: ₹1000
+                      </p>
+                    </div>
+                    <button
+                      class="btn-g w-full text-sm py-3 flex items-center justify-between px-6 border border-dark shadow-[2px_2px_0px_#1A1B27]"
+                    >
+                      BOOK A SESSION <span class="text-xl">↗</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="cslide w-full md:w-1/3 px-4">
+                <div
+                  class="bg-white border border-white/10 rounded-xl overflow-hidden shadow-lg h-full flex flex-col"
+                >
+                  <img
+                    src="./assets/images/member-2.png"
+                    alt="Apoorva Shukla"
+                    class="w-full h-56 object-cover object-top"
+                    onerror="this.style.display = 'none'"
+                  />
+                  <div
+                    class="p-6 bg-white flex-1 flex flex-col justify-between"
+                  >
+                    <div>
+                      <h3 class="text-dark font-bold text-xl mb-1">
+                        Apoorva Shukla
+                      </h3>
+                      <div class="flex items-center gap-2 mb-4">
+                        <span
+                          class="text-dark font-medium text-xs bg-gold/40 px-3 py-1 border border-dark rounded-full"
+                          >Counseling Psychologist</span
+                        >
+                      </div>
+                      <p class="text-dark/60 text-sm font-medium mb-6">
+                        1-On-1: ₹1000
+                      </p>
+                    </div>
+                    <button
+                      class="btn-g w-full text-sm py-3 flex items-center justify-between px-6 border border-dark shadow-[2px_2px_0px_#1A1B27]"
+                    >
+                      BOOK A SESSION <span class="text-xl">↗</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEET THE TEAM (BLOGS) -->
+    <section id="blog" class="bg-dark border-t border-white/5 py-24 pb-32">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2 class="h2 serif font-black text-4xl md:text-5xl text-white">
+            Meet The Team
+          </h2>
+          <p class="text-white/60 mt-4 max-w-xl mx-auto text-sm">
+            (Recent Insights)
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <article
+            class="bg-[#A4A9A0] rounded-xl overflow-hidden border-2 border-dark shadow-[4px_4px_0px_#1A1B27] group flex flex-col hover:translate-y-[-4px] transition-transform"
+          >
+            <div class="h-48 bg-cream flex items-center justify-center p-4">
+              <img
+                src="./assets/images/Blog post thumbnail.png"
+                alt="Blog 1"
+                class="h-full w-auto object-contain"
+                onerror="this.style.display = 'none'"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <h3
+                class="text-dark font-bold text-lg mt-2 mb-4 leading-snug flex-1"
+              >
+                How to know when it's time to seek therapy
+              </h3>
+              <div class="flex justify-between items-center mt-4">
+                <span class="text-dark/60 text-xs font-semibold"
+                  >March 18, 2026</span
+                >
+                <button
+                  class="bg-gold border border-dark px-6 py-2 rounded font-bold text-dark text-xs shadow-[2px_2px_0px_#1A1B27] hover:bg-gold/80"
+                >
+                  READ MORE
+                </button>
+              </div>
+            </div>
+          </article>
+          <article
+            class="bg-[#6B5A63]/80 rounded-xl overflow-hidden border-2 border-dark shadow-[4px_4px_0px_#1A1B27] group flex flex-col hover:translate-y-[-4px] transition-transform"
+          >
+            <div
+              class="h-48 bg-[#9B89A4]/30 flex items-center justify-center p-4"
+            >
+              <img
+                src="./assets/images/Blog post thumbnail-1.png"
+                alt="Blog 2"
+                class="h-full w-auto object-contain"
+                onerror="this.style.display = 'none'"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col bg-[#769391]">
+              <h3
+                class="text-dark font-bold text-lg mt-2 mb-4 leading-snug flex-1"
+              >
+                No, true therapists do not 'fix' you. Here's what they do
+                instead
+              </h3>
+              <div class="flex justify-between items-center mt-4">
+                <span class="text-dark/60 text-xs font-semibold"
+                  >March 10, 2026</span
+                >
+                <button
+                  class="bg-gold border border-dark px-6 py-2 rounded font-bold text-dark text-xs shadow-[2px_2px_0px_#1A1B27] hover:bg-gold/80"
+                >
+                  READ MORE
+                </button>
+              </div>
+            </div>
+          </article>
+          <article
+            class="bg-white rounded-xl overflow-hidden border-2 border-dark shadow-[4px_4px_0px_#1A1B27] group flex flex-col hover:translate-y-[-4px] transition-transform"
+          >
+            <div class="h-48 bg-white flex items-center justify-center p-4">
+              <img
+                src="./assets/images/Blog post thumbnail-2.png"
+                alt="Blog 3"
+                class="h-full w-auto object-contain"
+                onerror="this.style.display = 'none'"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <h3
+                class="text-dark font-bold text-lg mt-2 mb-4 leading-snug flex-1"
+              >
+                4 green flags to look for in your therapy journey
+              </h3>
+              <div class="flex justify-between items-center mt-4">
+                <span class="text-dark/60 text-xs font-semibold"
+                  >March 2, 2026</span
+                >
+                <button
+                  class="bg-gold border border-dark px-6 py-2 rounded font-bold text-dark text-xs shadow-[2px_2px_0px_#1A1B27] hover:bg-gold/80"
+                >
+                  READ MORE
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section id="faq" class="bg-dark border-t border-white/5 py-24">
+      <div class="max-w-3xl mx-auto px-6">
+        <div class="text-center mb-12">
+          <h2 class="h2 serif font-black text-4xl md:text-5xl text-white">
+            FAQs
+          </h2>
+        </div>
+        <div class="space-y-2">
+          <div class="faq-item">
+            <button class="faq-question">
+              How long does a typical therapy session last?
+              <svg
+                class="w-6 h-6 faq-icon"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                A standard therapy session typically lasts 50 to 60 minutes. The
+                exact duration may vary based on the specific type of therapy
+                and your therapist's approach.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              How do I know if therapy is right for me?
+              <svg
+                class="w-6 h-6 faq-icon"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                If you're feeling overwhelmed, stuck, or simply want to
+                understand yourself better, therapy can be a great tool. There
+                is no issue too small to discuss in therapy.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              What is the difference between counseling and therapy?
+              <svg
+                class="w-6 h-6 faq-icon"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                They are often used interchangeably. Counseling typically
+                focuses on specific issues over a shorter term, while therapy
+                goes deeper into chronic patterns and underlying mental health
+                conditions.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              Is what I share in therapy confidential?
+              <svg
+                class="w-6 h-6 faq-icon"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Absolutely. Everything discussed in your sessions is strictly
+                confidential, except in rare legal circumstances where there is
+                imminent risk to yourself or others.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              How often should I attend therapy sessions?
+              <svg
+                class="w-6 h-6 faq-icon"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Most clients start with weekly sessions to build momentum, then
+                transition to bi-weekly or monthly sessions as they meet their
+                goals. Your therapist will help you decide the best rhythm.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              Do you prescribe medication?
+              <svg
+                class="w-6 h-6 faq-icon"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                As psychologists and counselors, we do not prescribe medication.
+                If we believe medication might be helpful, we will refer you to
+                a trusted psychiatrist for an evaluation.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER CTA -->
+    <section class="bg-dark border-t border-white/10 py-16">
+      <div class="max-w-7xl mx-auto px-6 relative">
+        <div
+          class="border border-white/20 rounded-3xl p-10 md:p-16 flex flex-col md:flex-row items-center justify-between gap-10 overflow-hidden relative"
+        >
+          <div class="relative z-10 w-full md:w-1/2">
+            <h2
+              class="serif font-black text-3xl md:text-5xl text-white mb-6 leading-tight"
+            >
+              Reach out to us to find<br />perfect therapist for you
+            </h2>
+            <p class="text-white/60 mb-8 max-w-md leading-relaxed font-medium">
+              Take the first step. Our team will match you with a therapist who
+              gets you — within 48 hours.
+            </p>
+            <button class="btn-g px-10 py-4 text-base">Book a Session</button>
+          </div>
+          <div
+            class="relative z-10 w-full md:w-1/2 flex justify-center md:justify-end"
+          >
+            <div
+              class="w-64 h-64 bg-cream/10 rounded-full flex items-center justify-center p-8"
+            >
+              <img
+                src="./assets/images/happy.png"
+                alt="Happy clients"
+                class="w-full h-auto object-contain"
+                onerror="this.style.display = 'none'"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark py-8 pb-12">
+      <div
+        class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6"
+      >
+        <p
+          class="serif font-bold text-white/80 text-lg flex items-center gap-2"
+        >
+          <img
+            src="./assets/images/logo.png"
+            alt="The Therapy Park"
+            class="h-6"
+            onerror="this.style.display = 'none'"
+          />
+          <span class="text-white hidden">The Therapy Park</span>
+        </p>
+        <div class="flex gap-6 text-sm text-white/40">
+          <a href="#" class="hover:text-gold transition-colors"
+            >Privacy Policy</a
+          >
+          <a href="#" class="hover:text-gold transition-colors"
+            >Terms of Service</a
+          >
+          <a href="#" class="hover:text-gold transition-colors">Contact</a>
+        </div>
+        <div class="flex gap-5 text-white/50 text-xl">
+          <a
+            href="#"
+            class="hover:text-gold transition-colors"
+            aria-label="Instagram"
+            >📸</a
+          >
+          <a
+            href="#"
+            class="hover:text-gold transition-colors"
+            aria-label="LinkedIn"
+            >💼</a
+          >
+        </div>
+        <p class="text-white/30 text-xs">
+          © 2026 The Therapy Park. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      const hdr = document.getElementById("hdr");
+      window.addEventListener("scroll", () =>
+        hdr.classList.toggle("nav-scroll", scrollY > 40),
+      );
+      document
+        .getElementById("mb")
+        .addEventListener("click", () =>
+          document.getElementById("mmenu").classList.toggle("hidden"),
+        );
+
+      // FAQ Toggle Functionality
+      const faqItems = document.querySelectorAll(".faq-item");
+      faqItems.forEach((item) => {
+        const btn = item.querySelector(".faq-question");
+        btn.addEventListener("click", () => {
+          // Close others
+          faqItems.forEach((other) => {
+            if (other !== item) other.classList.remove("active");
+          });
+          // Toggle current
+          item.classList.toggle("active");
+        });
+      });
+
+      function mkCarousel(tid, pid, nid, visDesktop, dotId, visMobile = 1) {
+        const tr = document.getElementById(tid);
+        if (!tr) return;
+        const prev = document.getElementById(pid);
+        const next = document.getElementById(nid);
+        const slides = tr.children;
+        let cur = 0;
+
+        function step() {
+          return window.innerWidth >= 768 ? visDesktop : visMobile;
+        }
+        function max() {
+          return Math.max(0, slides.length - step());
+        }
+
+        function go(i) {
+          cur = Math.max(0, Math.min(i, max()));
+          Array.from(slides).forEach(
+            (s) => (s.style.width = 100 / step() + "%"),
+          );
+          tr.style.transform = `translateX(-${(100 / step()) * cur}%)`;
+          if (dotId) {
+            document
+              .querySelectorAll("#" + dotId + " .dot")
+              .forEach((d, idx) => {
+                d.classList.toggle("on", idx === cur);
+              });
+          }
+        }
+
+        if (prev) prev.addEventListener("click", () => go(cur - 1));
+        if (next) next.addEventListener("click", () => go(cur + 1));
+
+        if (dotId) {
+          const dc = document.getElementById(dotId);
+          if (dc && slides.length > 0) {
+            dc.innerHTML = "";
+            const dotCount = slides.length - step() + 1;
+            for (let i = 0; i < dotCount; i++) {
+              const d = document.createElement("button");
+              d.className = "dot" + (i === 0 ? " on" : "");
+              d.addEventListener("click", () => go(i));
+              dc.appendChild(d);
+            }
+          }
+        }
+
+        go(0);
+        window.addEventListener("resize", () => {
+          // Rebuild dots on resize since step() might change
+          if (dotId) {
+            const dc = document.getElementById(dotId);
+            if (dc) {
+              dc.innerHTML = "";
+              const dotCount = Math.max(1, slides.length - step() + 1);
+              for (let i = 0; i < dotCount; i++) {
+                const d = document.createElement("button");
+                d.className = "dot" + (i === cur ? " on" : "");
+                d.addEventListener("click", () => go(i));
+                dc.appendChild(d);
+              }
+            }
+          }
+          go(Math.min(cur, max()));
+        });
+
+        return {
+          go: () => go(cur + 1 > max() ? 0 : cur + 1),
+          getCur: () => cur,
+          getSlides: () => slides.length,
+        };
+      }
+
+      // Benefits Carousel (1 item per view)
+      const bCar = mkCarousel(
+        "benefit-track",
+        null,
+        null,
+        1,
+        "benefit-dots",
+        1,
+      );
+      if (bCar) setInterval(() => bCar.go(), 5000);
+
+      // Other carousels
+      mkCarousel("tt", "tp", "tn", 3, null, 1);
+      mkCarousel("met", "mp", "mn", 3, null, 1);
+    </script>
+  </body>
+</html>

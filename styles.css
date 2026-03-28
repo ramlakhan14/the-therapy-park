@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+*,*::before,*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #1A1B27;
+  color: #fff;
+}
+
+.nav-scroll {
+  background: rgba(26, 27, 39, 0.96);
+  backdrop-filter: blur(14px);
+}
+
+.serif {
+  font-family: 'Playfair Display', serif;
+}
+
+.gold-mark {
+  background: #E4C76C;
+  color: #1A1B27;
+  padding: 2px 10px 4px;
+  border-radius: 4px;
+}
+
+.wave svg {
+  display: block;
+}
+
+.scard {
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+  border: 1.5px solid transparent;
+}
+
+.scard:hover {
+  transform: translateY(-5px) scale(1.02);
+  border-color: #E4C76C;
+  box-shadow: 0 10px 30px rgba(228, 199, 108, 0.15);
+}
+
+.ctrack {
+  display: flex;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.cslide {
+  flex-shrink: 0;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #4B5563;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.dot.on {
+  background: #E4C76C;
+}
+
+.btn-g {
+  background: #E4C76C;
+  color: #1A1B27;
+  font-weight: 700;
+  padding: 12px 26px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  transition: opacity 0.2s, transform 0.15s;
+  font-size: 14px;
+}
+
+.btn-g:hover {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+
+.btn-o {
+  background: transparent;
+  color: #fff;
+  font-weight: 600;
+  padding: 11px 26px;
+  border-radius: 8px;
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  transition: border-color 0.2s;
+  font-size: 14px;
+}
+
+.btn-o:hover {
+  border-color: #E4C76C;
+}
+
+.btn-od {
+  background: transparent;
+  color: #1A1B27;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 8px;
+  border: 1.5px solid #1A1B27;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-od:hover {
+  background: #1A1B27;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .h1 { font-size: 2.4rem !important; }
+  .h2 { font-size: 2rem !important; }
+}
+
+/* FAQ Accordion Styles */
+.faq-item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 24px 0;
+}
+.faq-item:first-child {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.125rem;
+  font-weight: 500;
+  font-family: 'Inter', sans-serif;
+}
+.faq-question:hover {
+  color: #E4C76C;
+}
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.faq-answer-inner {
+  padding-top: 16px;
+}
+.faq-icon {
+  transition: transform 0.3s;
+}
+.faq-item.active .faq-icon {
+  transform: rotate(180deg);
+}
+.faq-item.active .faq-answer {
+  max-height: 300px; /* Adjust according to content length */
+}
